@@ -12,9 +12,9 @@ Functions:
     - butter_* and filter_*: Apply different Butterworth filters.
     - Compute_NSCR: Main analysis function for SCR computation.
 
-Author: Your Name
+Author: weidongli
 Date: 2025-11-06
-Repository: https://github.com/<your_username>/<repo_name>
+Repository: https://github.com/xiaoli4881/EDF-SignalPipeline
 """
 
 import os
@@ -180,7 +180,7 @@ def Compute_NSCR(exce_PATH: str, edf_file: str, name: str):
 # Batch Processing Main
 # ----------------------------
 if __name__ == "__main__":
-    file_path = r'H:\lwd\智能靠背2.0\声光协同2.1PSG'
+    file_path = 'PSG'
 
     for folder in os.listdir(file_path):
         p = os.path.join(file_path, folder)
@@ -205,3 +205,4 @@ if __name__ == "__main__":
 
         Compute_NSCR(txt_path, edf_path, name)
         print(f"[OK] Finished processing: {name}")
+
