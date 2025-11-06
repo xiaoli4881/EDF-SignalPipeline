@@ -15,9 +15,9 @@ Functions:
 - `breath_rate`: Load EDF, filter respiratory channels, and calculate
   breath rate over multiple segments.
 
-Author: Your Name
+Author: weidong li
 Date: 2025-11-06
-Repository: https://github.com/<your_username>/<repo_name>
+Repository: https://github.com/xiaoli4881/EDF-SignalPipeline
 """
 
 import mne
@@ -210,6 +210,7 @@ def breath_rate(path, time2, lent):
 
 
 # Example (uncomment for testing)
-# path = "E:\\data\\PSG\\subject.edf"
+# path = "subject.edf"
 # rates = breath_rate(path, time2="2024-11-28 15:32:21", lent=[3])
 # print(rates)
+
