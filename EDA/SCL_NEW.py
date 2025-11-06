@@ -13,9 +13,9 @@ Functions:
     - calculate_statistics: Compute mean, max, min, std, and variance of a list.
     - Compute_NSCR: Core function for EDA signal analysis.
 
-Author: Your Name
+Author: weidongli
 Date: 2025-11-06
-Repository: https://github.com/<your_username>/<repo_name>
+Repository: https://github.com/xiaoli4881/EDF-SignalPipeline
 """
 
 import os
@@ -31,7 +31,7 @@ import matplotlib.font_manager as fm
 # ----------------------------
 # Font Configuration
 # ----------------------------
-font_path = 'C:\\Windows\\Fonts\\simhei.ttf'  # For Windows Chinese font support
+font_path = 'simhei.ttf'  # For Windows Chinese font support
 my_font = fm.FontProperties(fname=font_path, size=12)
 
 
@@ -162,7 +162,7 @@ def Compute_NSCR(exce_PATH: str, edf_file: str, name: str):
 # Main Execution
 # ----------------------------
 if __name__ == "__main__":
-    root_path = r'H:\lwd\智能靠背2.0\声光协同2.1PSG'
+    root_path = 'PSG'
 
     for folder in os.listdir(root_path):
         psg_dir = os.path.join(root_path, folder)
@@ -181,3 +181,4 @@ if __name__ == "__main__":
         name = excel_files[0][:-5]
 
         Compute_NSCR(exce_path, edf_path, name)
+
