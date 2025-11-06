@@ -11,7 +11,7 @@ Functions:
 
 Author: weidongli
 Date: 2025-11-06
-Repository: https://github.com/<your_username>/<repo_name>
+Repository: https://github.com/xiaoli4881/EDF-SignalPipeline
 """
 
 import os
@@ -81,9 +81,9 @@ def app_time_get(path: str, start_time: str, keep_time: int):
 # ------------------------------------------------------------
 if __name__ == "__main__":
     # --- File paths ---
-    event_path = r"监测垫事件时间.txt"
-    mat_path = r"5sec_SC62002138.xlsx"
-    psg_path = r"1.edf"
+    event_path = "监测垫事件时间.txt"
+    mat_path = "5sec_SC62002138.xlsx"
+    psg_path = "1.edf"
 
     # --- Step 1: Read timestamps ---
     timestamps = txt_time_get(event_path)
@@ -128,3 +128,4 @@ if __name__ == "__main__":
     print("Mat data segments:", len(mat_values))
     print("PSG data segments:", len(psg_values))
     print("Matched times:", matched_times)
+
