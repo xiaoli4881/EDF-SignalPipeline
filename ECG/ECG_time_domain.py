@@ -10,9 +10,9 @@ Function:
 Returns:
     A formatted string containing HRV metrics and frequency-domain powers.
 
-Author: Your Name
+Author: weidongli
 Date: 2025-11-06
-Repository: https://github.com/your_username/ecg_analysis
+Repository: https://github.com/xiaoli4881/EDF-SignalPipeline
 """
 
 import os
@@ -162,3 +162,4 @@ if __name__ == "__main__":
     t = np.linspace(0, 10, 5120)  # 10秒，采样率512Hz
     fake_ecg = np.sin(2 * np.pi * 1.2 * t) + 0.05 * np.random.randn(len(t))
     print(caculate_ECG(fake_ecg))
+
