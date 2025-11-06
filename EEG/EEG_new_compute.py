@@ -25,7 +25,7 @@ from EEG_new_time_domain import caculate_EEG
 # 配置区
 # ==============================
 FONT_PATH = "SimHei.ttf"  # 中文字体路径
-DATA_PATH = "/keeson/code/lwd/Intelligent_Backrest_2.0/PSG"
+DATA_PATH = "PSG"
 RESULT_FILE = "results/EEG_single_mode.txt"
 
 os.makedirs("results", exist_ok=True)
