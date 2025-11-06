@@ -9,7 +9,7 @@ import matplotlib.font_manager as fm
 from matplotlib.font_manager import FontProperties
 
 # ==================== 基础设置 ====================
-font_path = 'C:\\Windows\\Fonts\\simhei.ttf'
+font_path = 'simhei.ttf'
 prop = FontProperties(fname=font_path, size=14)
 
 file_path = "PSG"
@@ -119,4 +119,5 @@ if __name__ == "__main__":
     for subject in subjects:
         process_subject(subject)
     print("\n🎯 ECG 数据分析完成，结果已保存至 ECG.txt")
+
 
