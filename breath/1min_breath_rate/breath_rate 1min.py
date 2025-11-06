@@ -8,7 +8,7 @@ the AMPD (Automatic Multiscale Peak Detection) algorithm.
 
 Author: weidongli
 Date: 2025-11-05
-Repository: https://github.com/<your_username>/<repo_name>
+Repository: https://github.com/xiaoli4881/EDF-SignalPipeline
 """
 
 import numpy as np
@@ -129,7 +129,7 @@ def calculate_BR(flow_signal: np.ndarray, fs: int = 512) -> int:
 # ============================================================
 if __name__ == "__main__":
     # 示例：使用 EDF 文件读取信号（请根据实际路径修改）
-    # edf_file = "path/to/ZH03.edf"
+    # edf_file = "1.edf"
     # raw = mne.io.read_raw_edf(edf_file, preload=True)
     # idx = raw.ch_names.index("RIP Thorax")
     # signal, _ = raw[idx, :]
@@ -140,3 +140,4 @@ if __name__ == "__main__":
     flow_signal = np.sin(2 * np.pi * 0.25 * t) + 0.05 * np.random.randn(len(t))
 
     calculate_BR(flow_signal)
+
