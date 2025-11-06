@@ -8,9 +8,9 @@ Functions:
     - filter_and_visualise: Remove baseline wander from ECG signal.
     - zhibiao: Compute and visualize heart rate variability indicators.
 
-Author: Your Name
+Author: weidongli
 Date: 2025-11-06
-Repository: https://github.com/<your_username>/<repo_name>
+Repository: https://github.com/xiaoli4881/EDF-SignalPipeline
 """
 
 import numpy as np
@@ -64,3 +64,4 @@ if __name__ == "__main__":
 
     filtered_signal = filter_and_visualise(example_data, sample_rate)
     zhibiao(filtered_signal, sample_rate)
+
