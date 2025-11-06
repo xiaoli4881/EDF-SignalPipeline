@@ -12,7 +12,7 @@ from matplotlib.font_manager import FontProperties
 font_path = 'C:\\Windows\\Fonts\\simhei.ttf'
 prop = FontProperties(fname=font_path, size=14)
 
-file_path = r"H:\智能靠背1.2\PSG"
+file_path = "PSG"
 output_dir = "signal_result"
 os.makedirs(output_dir, exist_ok=True)
 
@@ -119,3 +119,4 @@ if __name__ == "__main__":
     for subject in subjects:
         process_subject(subject)
     print("\n🎯 ECG 数据分析完成，结果已保存至 ECG.txt")
+
