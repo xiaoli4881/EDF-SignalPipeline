@@ -27,7 +27,7 @@ import heartpy as hp
 os.makedirs("signal_result", exist_ok=True)
 
 # 设置中文字体（适用于Windows）
-font_path = 'C:\\Windows\\Fonts\\simhei.ttf'
+font_path = 'simhei.ttf'
 my_font = fm.FontProperties(fname=font_path, size=12)
 
 
@@ -162,4 +162,5 @@ if __name__ == "__main__":
     t = np.linspace(0, 10, 5120)  # 10秒，采样率512Hz
     fake_ecg = np.sin(2 * np.pi * 1.2 * t) + 0.05 * np.random.randn(len(t))
     print(caculate_ECG(fake_ecg))
+
 
