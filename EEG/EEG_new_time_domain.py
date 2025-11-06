@@ -23,7 +23,7 @@ import matplotlib.font_manager as fm
 # ==========================
 # Font setup (for Chinese labels)
 # ==========================
-font_path = "C:\\Windows\\Fonts\\simhei.ttf"  # 黑体字体路径
+font_path = "simhei.ttf"  # 黑体字体路径
 my_font = fm.FontProperties(fname=font_path, size=12)
 
 
